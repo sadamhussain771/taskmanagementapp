@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TaskAppsForNexus</string>
+    <string name="create_task">Create Task</string>
+    <string name="task_title">Task Title</string>
+    <string name="task_description">Task Description</string>
+    <string name="capture_image">Capture Image</string>
+    <string name="location_not_captured">Location: Not captured</string>
+    <string name="get_current_location">Get Current Location</string>
+    <string name="create_task2">Create Task</string>
+    <string name="task_description_that_might_be_long_and_needs_to_be_truncated">Task description that might be long and needs to be truncated</string>
+    <string name="task_title2">Task Title</string>
+    <string name="add_task">Add Task</string>
+    <string name="error_loading_tasks">Error loading tasks</string>
+    <string name="tasks">Tasks</string>
+</resources>
